@@ -88,3 +88,5 @@ figma-export/
   preview.png
   assets/*.png
 ```
+
+<!-- product-sync: 2026-07-06 -->

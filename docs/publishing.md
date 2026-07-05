@@ -106,3 +106,5 @@ After PyPI and MCP Registry are live, submit the repository to MCP directories a
 - Smithery
 - PulseMCP
 - V2EX, Reddit, Hacker News, X, Zhihu, Juejin, Bilibili, and Unity communities
+
+<!-- product-sync: 2026-07-06 -->
